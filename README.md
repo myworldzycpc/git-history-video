@@ -28,10 +28,10 @@
 需要 Python ≥3.10、Git、`ffmpeg`/`ffprobe` 在 PATH 中，以及 `numpy`、`Pillow`。
 
 ```powershell
-cd D:\Python\git-history-video
+cd /path/to/git-history-video
 python -m pip install -e .
 # 或者不安装，直接在项目里设置：
-$env:PYTHONPATH="D:\Python\git-history-video\src"
+$env:PYTHONPATH="/path/to/git-history-video/src"
 python -m git_history_video --help
 ```
 
