@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+# Remote bare mirrors and throw-away test captures can be regenerated.
+examples/data/**/_clones/
+examples/previews/*.log
+*.tmp
+
+examples/previews/*.mp4
+examples/previews/stills
+examples/data

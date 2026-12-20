@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-history-video"
+version = "0.1.0"
+description = "Turn local or remote Git repositories into a cinematic commit-history timeline video."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "git-history-video contributors"}]
+keywords = ["git", "visualization", "video", "history", "timeline"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10",
+]
+
+[project.scripts]
+git-history-video = "git_history_video.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
